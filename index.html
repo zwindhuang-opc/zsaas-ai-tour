@@ -1,0 +1,537 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ZSAAS_AI — SaaS+AI omnichannel commerce operations platform</title>
+<meta name="description" content="Evidence-first product tour of ZSAAS_AI v1.2.1: six-screen operations console, real screenshots, automated test evidence, honest limitations." />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <span class="brand"><span class="dot"></span>ZSAAS_AI</span>
+    <nav>
+      <a href="#screens">Screens</a>
+      <a href="#evidence">Evidence</a>
+      <a href="#architecture">Architecture</a>
+      <a href="#limits">Limitations</a>
+      <a class="cta" href="mailto:zwindhuang@qq.com?subject=ZSAAS_AI%20demo%20request">Request a live demo</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Release v1.2.1 · 2026-12-25</p>
+      <h1>One console for acquisition, conversion and operations — backed by real evidence.</h1>
+      <p class="lede">
+        ZSAAS_AI is a SaaS+AI omnichannel commerce operations platform. Every control on every screen calls a real
+        API that reads or mutates real state; providers that are not configured say so instead of showing invented
+        data. This tour is generated from the release screenshots and the automated gate output.
+      </p>
+      <div class="stats">
+        <div><strong>112</strong><span>automated tests, 0 failures</span></div>
+        <div><strong>634</strong><span>bilingual i18n keys in parity</span></div>
+        <div><strong>6</strong><span>screens, 58 captures</span></div>
+        <div><strong>4</strong><span>breakpoints &amp; shell states</span></div>
+      </div>
+      <div class="hero-actions">
+        <a class="button" href="#screens">Browse the screens</a>
+        <a class="button ghost" href="#evidence">See the evidence</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap tour-nav" aria-label="Sections">
+    <nav>
+        <a href="#00-auth">Secure sign-in</a>
+        <a href="#01-command-center">Command center</a>
+        <a href="#02-acquisition">Acquisition &amp; GEO</a>
+        <a href="#03-conversion">Conversion center</a>
+        <a href="#04-foundation">SaaS foundation</a>
+        <a href="#05-ai-brain">AI brain</a>
+        <a href="#06-analytics-governance">Analytics &amp; governance</a>
+        <a href="#07-shell">Shell states</a>
+        <a href="#08-responsive">Responsive layouts</a>
+    </nav>
+  </section>
+
+  <div id="screens" class="wrap">
+    <section class="gallery" id="00-auth">
+      <header>
+        <h2>Secure sign-in</h2>
+        <p>Session-gated console: bootstrap the first owner, then sign in with scrypt-hashed credentials.</p>
+      </header>
+      <div class="grid">
+      <figure class="card">
+        <a href="assets/00-auth/01-login.png" target="_blank" rel="noopener">
+          <img src="assets/00-auth/01-login.png" alt="Authentication" loading="lazy" />
+        </a>
+        <figcaption><strong>Authentication</strong><span>Email/password sign-in and first-run bootstrap entry</span></figcaption>
+      </figure>
+      </div>
+    </section>
+    <section class="gallery" id="01-command-center">
+      <header>
+        <h2>Command center</h2>
+        <p>Live KPIs, funnel, provider readiness and the AI task feed assembled from the tenant database.</p>
+      </header>
+      <div class="grid">
+      <figure class="card card-wide">
+        <a href="assets/01-command-center/00-full-page.png" target="_blank" rel="noopener">
+          <img src="assets/01-command-center/00-full-page.png" alt="作战总览" loading="lazy" />
+        </a>
+        <figcaption><strong>作战总览</strong><span>Whole screen (all panels stacked, full page)</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/01-command-center/01-core-metrics.png" target="_blank" rel="noopener">
+          <img src="assets/01-command-center/01-core-metrics.png" alt="核心指标 / Core metrics" loading="lazy" />
+        </a>
+        <figcaption><strong>核心指标 / Core metrics</strong><span>Panel with its tabs, forms and buttons</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/01-command-center/02-omnichannel-funnel.png" target="_blank" rel="noopener">
+          <img src="assets/01-command-center/02-omnichannel-funnel.png" alt="全域运营漏斗 / Omnichannel funnel" loading="lazy" />
+        </a>
+        <figcaption><strong>全域运营漏斗 / Omnichannel funnel</strong><span>Panel with its tabs, forms and buttons</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/01-command-center/03-quick-launch.png" target="_blank" rel="noopener">
+          <img src="assets/01-command-center/03-quick-launch.png" alt="快捷发起 / Quick launch" loading="lazy" />
+        </a>
+        <figcaption><strong>快捷发起 / Quick launch</strong><span>Panel with its tabs, forms and buttons</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/01-command-center/04-provider-readiness.png" target="_blank" rel="noopener">
+          <img src="assets/01-command-center/04-provider-readiness.png" alt="供应商接入状态 / Provider readiness" loading="lazy" />
+        </a>
+        <figcaption><strong>供应商接入状态 / Provider readiness</strong><span>Panel with its tabs, forms and buttons</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/01-command-center/05-ai-task-feed.png" target="_blank" rel="noopener">
+          <img src="assets/01-command-center/05-ai-task-feed.png" alt="AI 任务动态 / AI task feed" loading="lazy" />
+        </a>
+        <figcaption><strong>AI 任务动态 / AI task feed</strong><span>Panel with its tabs, forms and buttons</span></figcaption>
+      </figure>
+      </div>
+    </section>
+    <section class="gallery" id="02-acquisition">
+      <header>
+        <h2>Acquisition &amp; GEO</h2>
+        <p>Channel onboarding, lead pool, referral advocates and GEO brand visibility diagnostics.</p>
+      </header>
+      <div class="grid">
+      <figure class="card card-wide">
+        <a href="assets/02-acquisition/00-full-page.png" target="_blank" rel="noopener">
+          <img src="assets/02-acquisition/00-full-page.png" alt="获客与 GEO" loading="lazy" />
+        </a>
+        <figcaption><strong>获客与 GEO</strong><span>Whole screen (all panels stacked, full page)</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/02-acquisition/01-public-channel-onboarding.png" target="_blank" rel="noopener">
+          <img src="assets/02-acquisition/01-public-channel-onboarding.png" alt="公域渠道接入 / Public channel onboarding" loading="lazy" />
+        </a>
+        <figcaption><strong>公域渠道接入 / Public channel onboarding</strong><span>Panel with its tabs, forms and buttons</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/02-acquisition/02-lead-pool.png" target="_blank" rel="noopener">
+          <img src="assets/02-acquisition/02-lead-pool.png" alt="线索池 / Lead pool" loading="lazy" />
+        </a>
+        <figcaption><strong>线索池 / Lead pool</strong><span>Panel with its tabs, forms and buttons</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/02-acquisition/03-referral-advocates.png" target="_blank" rel="noopener">
+          <img src="assets/02-acquisition/03-referral-advocates.png" alt="加我推荐官 / Referral advocates" loading="lazy" />
+        </a>
+        <figcaption><strong>加我推荐官 / Referral advocates</strong><span>Panel with its tabs, forms and buttons</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/02-acquisition/04-geo-brand-visibility.png" target="_blank" rel="noopener">
+          <img src="assets/02-acquisition/04-geo-brand-visibility.png" alt="GEO 品牌可见度 / GEO brand visibility" loading="lazy" />
+        </a>
+        <figcaption><strong>GEO 品牌可见度 / GEO brand visibility</strong><span>Panel with its tabs, forms and buttons</span></figcaption>
+      </figure>
+      </div>
+    </section>
+    <section class="gallery" id="03-conversion">
+      <header>
+        <h2>Conversion center</h2>
+        <p>Promotions, coupons, rule-based segments, 周期购 subscriptions, dormant revival, quote lab and order desk.</p>
+      </header>
+      <div class="grid">
+      <figure class="card card-wide">
+        <a href="assets/03-conversion/00-full-page.png" target="_blank" rel="noopener">
+          <img src="assets/03-conversion/00-full-page.png" alt="转化中心" loading="lazy" />
+        </a>
+        <figcaption><strong>转化中心</strong><span>Whole screen (all panels stacked, full page)</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/03-conversion/01-promotions-and-first-order-conversion.png" target="_blank" rel="noopener">
+          <img src="assets/03-conversion/01-promotions-and-first-order-conversion.png" alt="促销与首单转化 / Promotions and first-order conversion" loading="lazy" />
+        </a>
+        <figcaption><strong>促销与首单转化 / Promotions and first-order conversion</strong><span>Panel with its tabs, forms and buttons</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/03-conversion/02-coupons.png" target="_blank" rel="noopener">
+          <img src="assets/03-conversion/02-coupons.png" alt="优惠券 / Coupons" loading="lazy" />
+        </a>
+        <figcaption><strong>优惠券 / Coupons</strong><span>Panel with its tabs, forms and buttons</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/03-conversion/03-tags-segments-and-campaigns.png" target="_blank" rel="noopener">
+          <img src="assets/03-conversion/03-tags-segments-and-campaigns.png" alt="标签、人群与营销活动 / Tags, segments and campaigns" loading="lazy" />
+        </a>
+        <figcaption><strong>标签、人群与营销活动 / Tags, segments and campaigns</strong><span>Panel with its tabs, forms and buttons</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/03-conversion/04-subscriptions.png" target="_blank" rel="noopener">
+          <img src="assets/03-conversion/04-subscriptions.png" alt="周期购订阅 / Subscriptions (周期购)" loading="lazy" />
+        </a>
+        <figcaption><strong>周期购订阅 / Subscriptions (周期购)</strong><span>Panel with its tabs, forms and buttons</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/03-conversion/05-dormant-revival.png" target="_blank" rel="noopener">
+          <img src="assets/03-conversion/05-dormant-revival.png" alt="沉睡唤醒 / Dormant revival (沉睡唤醒)" loading="lazy" />
+        </a>
+        <figcaption><strong>沉睡唤醒 / Dormant revival (沉睡唤醒)</strong><span>Panel with its tabs, forms and buttons</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/03-conversion/06-quote-lab.png" target="_blank" rel="noopener">
+          <img src="assets/03-conversion/06-quote-lab.png" alt="报价试算台 / Quote lab" loading="lazy" />
+        </a>
+        <figcaption><strong>报价试算台 / Quote lab</strong><span>Panel with its tabs, forms and buttons</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/03-conversion/07-order-desk.png" target="_blank" rel="noopener">
+          <img src="assets/03-conversion/07-order-desk.png" alt="订单工作台 / Order desk" loading="lazy" />
+        </a>
+        <figcaption><strong>订单工作台 / Order desk</strong><span>Panel with its tabs, forms and buttons</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/03-conversion/08-members-and-points.png" target="_blank" rel="noopener">
+          <img src="assets/03-conversion/08-members-and-points.png" alt="会员与积分 / Members and points" loading="lazy" />
+        </a>
+        <figcaption><strong>会员与积分 / Members and points</strong><span>Panel with its tabs, forms and buttons</span></figcaption>
+      </figure>
+      </div>
+    </section>
+    <section class="gallery" id="04-foundation">
+      <header>
+        <h2>SaaS foundation</h2>
+        <p>Catalog and stock ledger, reward rules, SOP automation, storefront decoration, store ops, scripts, webhooks, API keys.</p>
+      </header>
+      <div class="grid">
+      <figure class="card card-wide">
+        <a href="assets/04-foundation/00-full-page.png" target="_blank" rel="noopener">
+          <img src="assets/04-foundation/00-full-page.png" alt="SaaS 数字底座" loading="lazy" />
+        </a>
+        <figcaption><strong>SaaS 数字底座</strong><span>Whole screen (all panels stacked, full page)</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/04-foundation/01-catalog-and-stock-ledger.png" target="_blank" rel="noopener">
+          <img src="assets/04-foundation/01-catalog-and-stock-ledger.png" alt="商品与库存台账 / Catalog and stock ledger" loading="lazy" />
+        </a>
+        <figcaption><strong>商品与库存台账 / Catalog and stock ledger</strong><span>Panel with its tabs, forms and buttons</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/04-foundation/02-order-reward-rules.png" target="_blank" rel="noopener">
+          <img src="assets/04-foundation/02-order-reward-rules.png" alt="订单有礼规则 / Order reward rules" loading="lazy" />
+        </a>
+        <figcaption><strong>订单有礼规则 / Order reward rules</strong><span>Panel with its tabs, forms and buttons</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/04-foundation/03-sop-ma-automation.png" target="_blank" rel="noopener">
+          <img src="assets/04-foundation/03-sop-ma-automation.png" alt="SOP / MA 自动化 / SOP / MA automation" loading="lazy" />
+        </a>
+        <figcaption><strong>SOP / MA 自动化 / SOP / MA automation</strong><span>Panel with its tabs, forms and buttons</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/04-foundation/04-storefront-decoration.png" target="_blank" rel="noopener">
+          <img src="assets/04-foundation/04-storefront-decoration.png" alt="微商城装修 / Storefront decoration" loading="lazy" />
+        </a>
+        <figcaption><strong>微商城装修 / Storefront decoration</strong><span>Panel with its tabs, forms and buttons</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/04-foundation/05-store-operations.png" target="_blank" rel="noopener">
+          <img src="assets/04-foundation/05-store-operations.png" alt="店铺运营 / Store operations" loading="lazy" />
+        </a>
+        <figcaption><strong>店铺运营 / Store operations</strong><span>Panel with its tabs, forms and buttons</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/04-foundation/06-script-library.png" target="_blank" rel="noopener">
+          <img src="assets/04-foundation/06-script-library.png" alt="话术库 / Script library (话术库)" loading="lazy" />
+        </a>
+        <figcaption><strong>话术库 / Script library (话术库)</strong><span>Panel with its tabs, forms and buttons</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/04-foundation/07-webhooks.png" target="_blank" rel="noopener">
+          <img src="assets/04-foundation/07-webhooks.png" alt="Webhook 推送 / Webhooks" loading="lazy" />
+        </a>
+        <figcaption><strong>Webhook 推送 / Webhooks</strong><span>Panel with its tabs, forms and buttons</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/04-foundation/08-open-api-and-reuse-keys.png" target="_blank" rel="noopener">
+          <img src="assets/04-foundation/08-open-api-and-reuse-keys.png" alt="开放 API 与复用密钥 / Open API and reuse keys" loading="lazy" />
+        </a>
+        <figcaption><strong>开放 API 与复用密钥 / Open API and reuse keys</strong><span>Panel with its tabs, forms and buttons</span></figcaption>
+      </figure>
+      </div>
+    </section>
+    <section class="gallery" id="05-ai-brain">
+      <header>
+        <h2>AI brain</h2>
+        <p>Agent roster, task submission and job records; unconfigured runtimes are reported honestly.</p>
+      </header>
+      <div class="grid">
+      <figure class="card card-wide">
+        <a href="assets/05-ai-brain/00-full-page.png" target="_blank" rel="noopener">
+          <img src="assets/05-ai-brain/00-full-page.png" alt="AI 大脑工作室" loading="lazy" />
+        </a>
+        <figcaption><strong>AI 大脑工作室</strong><span>Whole screen (all panels stacked, full page)</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/05-ai-brain/01-zsaas-agent-runtime-url.png" target="_blank" rel="noopener">
+          <img src="assets/05-ai-brain/01-zsaas-agent-runtime-url.png" alt="未配置（环境变量 ZSAAS_AGENT_RUNTIME_URL）" loading="lazy" />
+        </a>
+        <figcaption><strong>未配置（环境变量 ZSAAS_AGENT_RUNTIME_URL）</strong><span>Panel with its tabs, forms and buttons</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/05-ai-brain/02-agent-roster.png" target="_blank" rel="noopener">
+          <img src="assets/05-ai-brain/02-agent-roster.png" alt="智能体阵容 / Agent roster" loading="lazy" />
+        </a>
+        <figcaption><strong>智能体阵容 / Agent roster</strong><span>Panel with its tabs, forms and buttons</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/05-ai-brain/03-submit-a-task.png" target="_blank" rel="noopener">
+          <img src="assets/05-ai-brain/03-submit-a-task.png" alt="发起任务 / Submit a task" loading="lazy" />
+        </a>
+        <figcaption><strong>发起任务 / Submit a task</strong><span>Panel with its tabs, forms and buttons</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/05-ai-brain/04-task-records.png" target="_blank" rel="noopener">
+          <img src="assets/05-ai-brain/04-task-records.png" alt="任务记录 / Task records" loading="lazy" />
+        </a>
+        <figcaption><strong>任务记录 / Task records</strong><span>Panel with its tabs, forms and buttons</span></figcaption>
+      </figure>
+      </div>
+    </section>
+    <section class="gallery" id="06-analytics-governance">
+      <header>
+        <h2>Analytics &amp; governance</h2>
+        <p>GMV trend, reports and RFM, content studio, audit log, system health and tenant settings.</p>
+      </header>
+      <div class="grid">
+      <figure class="card card-wide">
+        <a href="assets/06-analytics-governance/00-full-page.png" target="_blank" rel="noopener">
+          <img src="assets/06-analytics-governance/00-full-page.png" alt="分析与治理" loading="lazy" />
+        </a>
+        <figcaption><strong>分析与治理</strong><span>Whole screen (all panels stacked, full page)</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/06-analytics-governance/01-gmv-trend.png" target="_blank" rel="noopener">
+          <img src="assets/06-analytics-governance/01-gmv-trend.png" alt="成交趋势 / GMV trend" loading="lazy" />
+        </a>
+        <figcaption><strong>成交趋势 / GMV trend</strong><span>Panel with its tabs, forms and buttons</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/06-analytics-governance/02-reports-and-rfm-profile.png" target="_blank" rel="noopener">
+          <img src="assets/06-analytics-governance/02-reports-and-rfm-profile.png" alt="报告与 RFM 画像 / Reports and RFM profile" loading="lazy" />
+        </a>
+        <figcaption><strong>报告与 RFM 画像 / Reports and RFM profile</strong><span>Panel with its tabs, forms and buttons</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/06-analytics-governance/03-content-studio.png" target="_blank" rel="noopener">
+          <img src="assets/06-analytics-governance/03-content-studio.png" alt="内容工作室 / Content studio" loading="lazy" />
+        </a>
+        <figcaption><strong>内容工作室 / Content studio</strong><span>Panel with its tabs, forms and buttons</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/06-analytics-governance/04-audit-log.png" target="_blank" rel="noopener">
+          <img src="assets/06-analytics-governance/04-audit-log.png" alt="审计日志 / Audit log" loading="lazy" />
+        </a>
+        <figcaption><strong>审计日志 / Audit log</strong><span>Panel with its tabs, forms and buttons</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/06-analytics-governance/05-system-health.png" target="_blank" rel="noopener">
+          <img src="assets/06-analytics-governance/05-system-health.png" alt="系统健康 / System health" loading="lazy" />
+        </a>
+        <figcaption><strong>系统健康 / System health</strong><span>Panel with its tabs, forms and buttons</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/06-analytics-governance/06-tenant-settings.png" target="_blank" rel="noopener">
+          <img src="assets/06-analytics-governance/06-tenant-settings.png" alt="租户设置 / Tenant settings" loading="lazy" />
+        </a>
+        <figcaption><strong>租户设置 / Tenant settings</strong><span>Panel with its tabs, forms and buttons</span></figcaption>
+      </figure>
+      </div>
+    </section>
+    <section class="gallery" id="07-shell">
+      <header>
+        <h2>Shell states</h2>
+        <p>Command palette, collapsed navigation and the English locale rendered from the same catalogue.</p>
+      </header>
+      <div class="grid">
+      <figure class="card">
+        <a href="assets/07-shell/01-command-palette.png" target="_blank" rel="noopener">
+          <img src="assets/07-shell/01-command-palette.png" alt="Command palette" loading="lazy" />
+        </a>
+        <figcaption><strong>Command palette</strong><span>Global page search overlay opened from the top bar</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/07-shell/02-sidebar-collapsed.png" target="_blank" rel="noopener">
+          <img src="assets/07-shell/02-sidebar-collapsed.png" alt="Collapsed navigation" loading="lazy" />
+        </a>
+        <figcaption><strong>Collapsed navigation</strong><span>Sidebar icon rail state with the page canvas widened</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/07-shell/03-locale-en-command-center.png" target="_blank" rel="noopener">
+          <img src="assets/07-shell/03-locale-en-command-center.png" alt="English locale" loading="lazy" />
+        </a>
+        <figcaption><strong>English locale</strong><span>Full bilingual parity: same screen rendered in en-US</span></figcaption>
+      </figure>
+      </div>
+    </section>
+    <section class="gallery" id="08-responsive">
+      <header>
+        <h2>Responsive layouts</h2>
+        <p>Every screen at 320px and 768px, plus the mobile search overlay.</p>
+      </header>
+      <div class="grid">
+      <figure class="card">
+        <a href="assets/08-responsive/mobile-320-01-command-center.png" target="_blank" rel="noopener">
+          <img src="assets/08-responsive/mobile-320-01-command-center.png" alt="01-command-center @320" loading="lazy" />
+        </a>
+        <figcaption><strong>01-command-center @320</strong><span>Mobile layout, bottom tabs, no horizontal overflow</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/08-responsive/mobile-320-02-acquisition.png" target="_blank" rel="noopener">
+          <img src="assets/08-responsive/mobile-320-02-acquisition.png" alt="02-acquisition @320" loading="lazy" />
+        </a>
+        <figcaption><strong>02-acquisition @320</strong><span>Mobile layout, bottom tabs, no horizontal overflow</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/08-responsive/mobile-320-03-conversion.png" target="_blank" rel="noopener">
+          <img src="assets/08-responsive/mobile-320-03-conversion.png" alt="03-conversion @320" loading="lazy" />
+        </a>
+        <figcaption><strong>03-conversion @320</strong><span>Mobile layout, bottom tabs, no horizontal overflow</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/08-responsive/mobile-320-04-foundation.png" target="_blank" rel="noopener">
+          <img src="assets/08-responsive/mobile-320-04-foundation.png" alt="04-foundation @320" loading="lazy" />
+        </a>
+        <figcaption><strong>04-foundation @320</strong><span>Mobile layout, bottom tabs, no horizontal overflow</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/08-responsive/mobile-320-05-ai-brain.png" target="_blank" rel="noopener">
+          <img src="assets/08-responsive/mobile-320-05-ai-brain.png" alt="05-ai-brain @320" loading="lazy" />
+        </a>
+        <figcaption><strong>05-ai-brain @320</strong><span>Mobile layout, bottom tabs, no horizontal overflow</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/08-responsive/mobile-320-06-analytics-governance.png" target="_blank" rel="noopener">
+          <img src="assets/08-responsive/mobile-320-06-analytics-governance.png" alt="06-analytics-governance @320" loading="lazy" />
+        </a>
+        <figcaption><strong>06-analytics-governance @320</strong><span>Mobile layout, bottom tabs, no horizontal overflow</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/08-responsive/mobile-320-search-overlay.png" target="_blank" rel="noopener">
+          <img src="assets/08-responsive/mobile-320-search-overlay.png" alt="Mobile search overlay" loading="lazy" />
+        </a>
+        <figcaption><strong>Mobile search overlay</strong><span>Full-screen page jump dialog on a 320px viewport</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/08-responsive/tablet-768-01-command-center.png" target="_blank" rel="noopener">
+          <img src="assets/08-responsive/tablet-768-01-command-center.png" alt="01-command-center @768" loading="lazy" />
+        </a>
+        <figcaption><strong>01-command-center @768</strong><span>Tablet two-column panel flow</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/08-responsive/tablet-768-02-acquisition.png" target="_blank" rel="noopener">
+          <img src="assets/08-responsive/tablet-768-02-acquisition.png" alt="02-acquisition @768" loading="lazy" />
+        </a>
+        <figcaption><strong>02-acquisition @768</strong><span>Tablet two-column panel flow</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/08-responsive/tablet-768-03-conversion.png" target="_blank" rel="noopener">
+          <img src="assets/08-responsive/tablet-768-03-conversion.png" alt="03-conversion @768" loading="lazy" />
+        </a>
+        <figcaption><strong>03-conversion @768</strong><span>Tablet two-column panel flow</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/08-responsive/tablet-768-04-foundation.png" target="_blank" rel="noopener">
+          <img src="assets/08-responsive/tablet-768-04-foundation.png" alt="04-foundation @768" loading="lazy" />
+        </a>
+        <figcaption><strong>04-foundation @768</strong><span>Tablet two-column panel flow</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/08-responsive/tablet-768-05-ai-brain.png" target="_blank" rel="noopener">
+          <img src="assets/08-responsive/tablet-768-05-ai-brain.png" alt="05-ai-brain @768" loading="lazy" />
+        </a>
+        <figcaption><strong>05-ai-brain @768</strong><span>Tablet two-column panel flow</span></figcaption>
+      </figure>
+      <figure class="card">
+        <a href="assets/08-responsive/tablet-768-06-analytics-governance.png" target="_blank" rel="noopener">
+          <img src="assets/08-responsive/tablet-768-06-analytics-governance.png" alt="06-analytics-governance @768" loading="lazy" />
+        </a>
+        <figcaption><strong>06-analytics-governance @768</strong><span>Tablet two-column panel flow</span></figcaption>
+      </figure>
+      </div>
+    </section>
+  </div>
+
+  <section id="evidence" class="wrap panel-block">
+    <h2>Release evidence</h2>
+    <p>
+      The gates below run in the repository on every release. Numbers are read from the committed JUnit report and
+      i18n catalogue at build time — nothing here is typed by hand.
+    </p>
+    <ul class="evidence">
+      <li><strong>Tests</strong><span>112 cases, 0 failures (JUnit XML)</span></li>
+      <li><strong>Runtime</strong><span>429.455 seconds of test execution in the recorded run</span></li>
+      <li><strong>i18n</strong><span>634 keys, zh-CN/en-US parity, no hardcoded copy</span></li>
+      <li><strong>Build</strong><span>TypeScript project references clean, Vite production bundle</span></li>
+      <li><strong>Screens</strong><span>Captured by <code>scripts/screenshots.js</code> against the running stack</span></li>
+    </ul>
+  </section>
+
+  <section id="architecture" class="wrap panel-block">
+    <h2>Architecture</h2>
+    <div class="arch">
+      <div class="arch-row">
+        <div class="box"><strong>apps/web</strong><span>React 18 + Vite + TypeScript console, six-screen registry, zh-CN/en-US, command palette</span></div>
+        <div class="box"><strong>apps/api</strong><span>Express, SQLite (WAL), scrypt auth, API keys, HMAC webhooks, audit log, retention</span></div>
+      </div>
+      <div class="arch-row">
+        <div class="box"><strong>packages/saas-core</strong><span>Pure domain modules: pricing, points, coupons, segments, RFM — unit tested without I/O</span></div>
+        <div class="box"><strong>evidence</strong><span>JUnit XML, i18n gates, hardcode audit, versioned screenshots per release</span></div>
+      </div>
+    </div>
+    <p class="muted">
+      The console is workspace-structured (<code>apps/*</code>, <code>packages/*</code>) so sibling products can reuse
+      the domain core and the release tooling without forking the API.
+    </p>
+  </section>
+
+  <section id="limits" class="wrap panel-block">
+    <h2>What is not shipped</h2>
+    <p>Stated up front, because the alternative is a demo full of dead buttons:</p>
+    <ul class="limits">
+      <li>Distribution / multi-level referral payouts (FR-B04)</li>
+      <li>WeCom and Channels message sending plus SCRM conversation archive (needs signed credentials)</li>
+      <li>LLM and GEO engine execution — adapters declare <code>implemented:false</code> and the API answers <code>UNCONFIGURED</code></li>
+      <li>SSE streaming chat and approval UI, template library, usage ledger, embed widget, Postgres seam, Playwright suite</li>
+    </ul>
+    <p class="muted">Everything above is tracked in the backlog with the reason it is blocked, not hidden.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>ZSAAS_AI v1.2.1 · UI captured v1.2.1 · 2026-12-25 · <a href="mailto:zwindhuang@qq.com">zwindhuang@qq.com</a></p>
+    <p class="muted">Screenshots are of the running system with a seeded UAT tenant. No mock data, no fabricated providers.</p>
+  </div>
+</footer>
+</body>
+</html>
